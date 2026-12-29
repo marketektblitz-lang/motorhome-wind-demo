@@ -1,7 +1,7 @@
 /* Motorhome Wind service worker: each build gets its own complete app cache. */
-const VERSION = "mhw-v5-5542fc440ba0";
+const VERSION = "mhw-v5-e9601d7997a7";
 const SHELL = self.registration.scope;
-const BUILD_ASSETS = ["assets/index-B9CWhF87.js","assets/index-Biiz5PlL.css"];
+const BUILD_ASSETS = ["assets/index-D4wp3pL8.js","assets/index-DYgEBTu1.css"];
 
 async function precache() {
   const cache = await caches.open(VERSION);
