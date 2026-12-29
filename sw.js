@@ -1,5 +1,5 @@
 /* Motorhome Wind service worker: precaches the app shell and built assets on install. */
-const VERSION = "mhw-v3";
+const VERSION = "mhw-v4";
 const SHELL = self.registration.scope;
 
 async function precache() {
